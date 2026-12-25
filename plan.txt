@@ -1,0 +1,134 @@
+# LUXURY MOTORS – PROJECT PLAN
+
+Develop a premium, responsive luxury car dealership website using **HTML, CSS, JavaScript, Node.js, Express.js and MongoDB (Mongoose)** with ES Modules.
+
+**Main Features:**
+- Homepage and featured cars.
+- Car listings, search and filtering.
+- Individual car details.
+- Car management (CRUD operations).
+- Contact form.
+
+**Design:** Elegant black, white and champagne-gold theme.
+
+**Architecture:** Separate frontend and backend with modular structure, REST APIs and Fetch API integration.
+
+**Exclusions:** No authentication, payments, online bookings or React.
+
+**Development:** Build phase by phase using Antigravity. Keep code beginner-friendly, explain implementations and test each phase before proceeding.
+We are starting Phase 1 of the Luxury Motors project.
+
+First, read the project plan in plan.txt.
+
+**Tasks:**
+1. Create separate frontend and backend folders.
+2. Set up the frontend folder structure.
+3. Create the following HTML pages:
+   - index.html (Home)
+   - cars.html (Our Cars)
+   - car-details.html
+   - manage-cars.html
+   - contact.html
+4. Create separate CSS and JavaScript folders.
+5. Design a premium luxury car dealership website.
+6. Use a black, white and champagne-gold color scheme.
+7. Make the design modern, elegant and responsive.
+8. Add a consistent navigation bar and footer.
+9. Use high-quality luxury car images.
+
+**Important:**
+- Use only HTML, CSS and Vanilla JavaScript.
+- Do not use React or frontend frameworks.
+- Do not implement backend functionality yet.
+- Do not implement authentication.
+- Keep the code clean and beginner-friendly.
+- Make all navigation links functional.
+
+Complete the frontend design before moving to the next phase. Explain the created files and wait for my approval.
+
+Now start Phase 2 of the Luxury Motors project.
+
+Review the existing frontend files before making changes.
+
+**Tasks:**
+1. Add JavaScript functionality to the website.
+2. Implement car search and brand filtering.
+3. Implement car detail page navigation using car IDs.
+4. Create a form for adding new cars.
+5. Add edit and delete interface functionality.
+6. Add contact form validation.
+7. Implement basic sorting by price.
+8. Keep JavaScript code organized in separate files.
+
+**Important:**
+- Use Vanilla JavaScript only.
+- Do not use React or other frameworks.
+- Do not connect MongoDB or Express yet.
+- Use temporary sample data where necessary.
+- Keep existing design and layout consistent.
+
+Test all frontend interactions and explain the implementation. Wait for approval before proceeding.
+
+Now start Phase 3 of the Luxury Motors project.
+
+Review the existing project structure and frontend before development.
+
+**Technology:**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- ES Modules
+
+**Tasks:**
+1. Initialize the backend project.
+2. Configure ES Modules using "type": "module".
+3. Install and configure required dependencies.
+4. Connect MongoDB using Mongoose.
+5. Create Car and Contact models.
+6. Create separate controllers for car and contact operations.
+7. Create separate API routes.
+8. Implement REST APIs for:
+   - Create car
+   - Get all cars
+   - Get car by ID
+   - Update car
+   - Delete car
+   - Submit contact form
+9. Configure Express middleware and error handling.
+10. Use environment variables for database connection details.
+
+**Important:**
+- Follow modular architecture.
+- Use import/export syntax.
+- Do not implement authentication.
+- Do not unnecessarily modify frontend files.
+- Keep code beginner-friendly.
+- Explain each model, controller and route.
+
+Test the APIs using Postman and wait for my approval.
+
+Now start Phase 4 of the Luxury Motors project.
+
+Review the existing frontend and backend code before integration.
+
+**Tasks:**
+1. Connect the frontend with backend REST APIs using Fetch API.
+2. Retrieve cars dynamically from MongoDB.
+3. Display cars on the homepage and Our Cars page.
+4. Implement car search and filtering using database records.
+5. Display individual car details using car IDs.
+6. Connect the Add Car form to the backend.
+7. Implement Edit and Delete operations.
+8. Connect the contact form to the Contact API.
+9. Add appropriate loading indicators and error messages.
+10. Test all CRUD operations and fix integration errors.
+
+**Important:**
+- Use Vanilla JavaScript.
+- Keep the existing website design unchanged.
+- Do not duplicate existing functionality.
+- Handle API errors properly.
+- Ensure frontend and backend work together correctly.
+
+After completion, test the complete application and explain how data flows between frontend, backend and MongoDB. Wait for my approval before making additional changes.

@@ -1,0 +1,199 @@
+/* ==========================================================================
+   LUXURY MOTORS — Responsive Breakpoints (Phase 1)
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops */
+@media (max-width: 1120px) {
+  .cars-grid,
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .manage-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .details-panel {
+    position: static;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Tablets & Navigation Collapse */
+@media (max-width: 920px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background-color: rgba(10, 10, 11, 0.98);
+    border-bottom: 1px solid var(--border-dark);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem var(--container-pad) 2rem;
+    gap: 0.25rem;
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.35s var(--ease-luxury), opacity 0.35s var(--ease-luxury);
+  }
+
+  .site-header.is-scrolled .nav-menu {
+    top: 72px;
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding-block: 0.85rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 0.82rem;
+  }
+
+  .split,
+  .split--reverse,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid,
+  .summary-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .stat-item:nth-child(1),
+  .stat-item:nth-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .showroom-card img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 640px) {
+  .cars-grid,
+  .pillars-grid,
+  .form-grid,
+  .highlights-grid,
+  .toolbar,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid,
+  .summary-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1.65rem 1rem;
+  }
+
+  .stat-item:last-child {
+    border-bottom: none;
+  }
+
+  .gallery-thumbs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__content {
+    padding-block: 3.5rem 4.5rem;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(10, 10, 11, 0.72) 0%,
+      rgba(10, 10, 11, 0.85) 55%,
+      rgba(10, 10, 11, 0.94) 100%
+    );
+  }
+
+  .hero__actions .btn,
+  .cta-band__actions .btn {
+    width: 100%;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .car-card__footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .car-card__footer .btn {
+    width: 100%;
+  }
+
+  .panel,
+  .contact-info-card,
+  .details-panel {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .spec-table th,
+  .spec-table td {
+    display: block;
+    width: 100%;
+    padding: 0.65rem 1rem;
+  }
+
+  .spec-table th {
+    padding-bottom: 0.25rem;
+    border-bottom: none;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

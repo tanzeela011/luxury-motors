@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Motors — Bespoke Luxury &amp; Exotic Automobiles</title>
+    <meta
+      name="description"
+      content="Discover curated Rolls-Royce, Bentley, Maybach, Porsche, Aston Martin, and bespoke exotic automobiles at Luxury Motors."
+    />
+
+    <!-- Editorial Typography (Google Fonts with graceful fallbacks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <!-- ==================== HEADER / NAVIGATION ==================== -->
+    <header class="site-header site-header--transparent">
+      <div class="container navbar">
+        <a href="index.html" class="brand" aria-label="Luxury Motors Home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.3">
+              <polygon points="18,2 33,10.5 33,25.5 18,34 3,25.5 3,10.5" />
+              <path d="M11 24V12l7 8 7-8v12" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Luxury Motors</span>
+            <span class="brand__sub">Geneva &middot; London</span>
+          </span>
+        </a>
+
+        <nav class="nav-menu" id="primaryNav" aria-label="Primary Navigation">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="cars.html" class="nav-link">Our Cars</a>
+          <a href="car-details.html" class="nav-link">Car Details</a>
+          <a href="manage-cars.html" class="nav-link">Manage Cars</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn--outline-gold btn--sm">Inquire</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primaryNav"
+          >
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main id="mainContent">
+      <!-- Hero Section -->
+      <section class="hero" aria-label="Featured Showcase">
+        <div class="hero__media">
+          <img
+            src="images/hero-car.jpg"
+            alt="Obsidian black luxury grand tourer coupe inside a dark marble and champagne-gold lit showroom"
+            class="hero__img"
+          />
+          <div class="hero__overlay" aria-hidden="true"></div>
+        </div>
+
+        <div class="container">
+          <div class="hero__content">
+            <span class="eyebrow">Est. 1998 &middot; Curated Automotive House</span>
+            <h1 class="heading-xl hero__title">
+              Where Engineering Meets <em>Timeless</em> Elegance
+            </h1>
+            <p class="lead hero__lead">
+              An extraordinary portfolio of hand-selected grand tourers, bespoke flagship
+              limousines, and collector-grade supercars — presented with quiet distinction.
+            </p>
+            <div class="hero__actions">
+              <a href="cars.html" class="btn btn--gold">
+                Explore Collection
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="contact.html" class="btn btn--outline-light">Private Consultation</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="hero__scroll-line"></span>
+        </div>
+      </section>
+
+      <!-- Heritage Metrics Ribbon -->
+      <section class="stats-strip" aria-label="Showroom Highlights">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-item__value">28+</div>
+              <div class="stat-item__label">Years of Heritage</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item__value">650+</div>
+              <div class="stat-item__label">Motorcars Delivered</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item__value">18</div>
+              <div class="stat-item__label">Countries Served</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item__value">100%</div>
+              <div class="stat-item__label">Verified Provenance</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Collection -->
+      <section class="section section--ivory" id="featured">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <span class="eyebrow">Signature Selection</span>
+              <h2 class="heading-lg">Featured Automobiles</h2>
+            </div>
+            <a href="cars.html" class="text-link">
+              View All Vehicles
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="cars-grid" id="featuredCarsGrid">
+            <!-- Featured Car 1 -->
+            <article class="car-card" data-reveal>
+              <div class="car-card__media">
+                <img
+                  src="images/car-phantom.jpg"
+                  alt="2025 Rolls-Royce Cullinan Black Badge in Obsidian Black"
+                  class="car-card__img"
+                />
+                <span class="car-card__badge">Featured</span>
+              </div>
+              <div class="car-card__body">
+                <span class="car-card__brand">Rolls-Royce</span>
+                <h3 class="car-card__title">Cullinan Black Badge</h3>
+                <div class="car-card__specs">
+                  <div class="car-card__spec"><strong>2025</strong>Year</div>
+                  <div class="car-card__spec"><strong>420 mi</strong>Mileage</div>
+                  <div class="car-card__spec"><strong>591 hp</strong>V12 Twin-Turbo</div>
+                </div>
+                <div class="car-card__footer">
+                  <div>
+                    <span class="car-card__price-label">Guide Price</span>
+                    <span class="car-card__price">$448,000</span>
+                  </div>
+                  <a href="car-details.html?id=1" class="btn btn--outline-dark btn--sm">
+                    View Details
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Featured Car 2 -->
+            <article class="car-card" data-reveal>
+              <div class="car-card__media">
+                <img
+                  src="images/car-continental.jpg"
+                  alt="2024 Bentley Continental GT Speed in Pearl White with bronze wheels"
+                  class="car-card__img"
+                />
+                <span class="car-card__badge">New Arrival</span>
+              </div>
+              <div class="car-card__body">
+                <span class="car-card__brand">Bentley</span>
+                <h3 class="car-card__title">Continental GT Speed</h3>
+                <div class="car-card__specs">
+                  <div class="car-card__spec"><strong>2024</strong>Year</div>
+                  <div class="car-card__spec"><strong>1,850 mi</strong>Mileage</div>
+                  <div class="car-card__spec"><strong>650 hp</strong>W12 Grand Tourer</div>
+                </div>
+                <div class="car-card__footer">
+                  <div>
+                    <span class="car-card__price-label">Guide Price</span>
+                    <span class="car-card__price">$318,000</span>
+                  </div>
+                  <a href="car-details.html?id=2" class="btn btn--outline-dark btn--sm">
+                    View Details
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Featured Car 3 -->
+            <article class="car-card" data-reveal>
+              <div class="car-card__media">
+                <img
+                  src="images/car-gt-coupe.jpg"
+                  alt="2025 Porsche 911 Turbo S in Satin Obsidian Black with gold forged wheels"
+                  class="car-card__img"
+                />
+                <span class="car-card__badge">Collector Spec</span>
+              </div>
+              <div class="car-card__body">
+                <span class="car-card__brand">Porsche</span>
+                <h3 class="car-card__title">911 Turbo S Exclusive</h3>
+                <div class="car-card__specs">
+                  <div class="car-card__spec"><strong>2025</strong>Year</div>
+                  <div class="car-card__spec"><strong>680 mi</strong>Mileage</div>
+                  <div class="car-card__spec"><strong>640 hp</strong>Flat-6 Twin-Turbo</div>
+                </div>
+                <div class="car-card__footer">
+                  <div>
+                    <span class="car-card__price-label">Guide Price</span>
+                    <span class="car-card__price">$274,500</span>
+                  </div>
+                  <a href="car-details.html?id=3" class="btn btn--outline-dark btn--sm">
+                    View Details
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Atelier / Showroom Editorial Split -->
+      <section class="section section--dark">
+        <div class="container">
+          <div class="split">
+            <div class="split__media" data-reveal>
+              <div class="split__frame">
+                <img
+                  src="images/showroom.jpg"
+                  alt="Close-up of a bespoke bronze Rolls-Royce flagship motorcar presented by Luxury Motors"
+                />
+                <div class="split__caption">Mayfair Private Salon &middot; London</div>
+              </div>
+            </div>
+
+            <div class="split__content" data-reveal>
+              <span class="eyebrow">The House Philosophy</span>
+              <h2 class="heading-lg">Curated for Discerning Collectors</h2>
+              <div class="gold-rule"></div>
+              <p class="lead">
+                Every automobile offered by Luxury Motors undergoes a 200-point provenance and
+                craftsmanship inspection before entering our private gallery. We favor rare
+                specifications, low mileage, and impeccable ownership histories.
+              </p>
+
+              <ul class="feature-list">
+                <li class="feature-list__item">
+                  <svg class="feature-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.5 5.5 21l2-7.8L2 9h7l3-7z" />
+                  </svg>
+                  <div>
+                    <div class="feature-list__title">Bespoke Commissioning</div>
+                    <p class="feature-list__desc">
+                      Guidance on rare paints, leathers, and factory atelier allocations.
+                    </p>
+                  </div>
+                </li>
+                <li class="feature-list__item">
+                  <svg class="feature-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                  <div>
+                    <div class="feature-list__title">Documented Provenance</div>
+                    <p class="feature-list__desc">
+                      Complete factory dossiers, service records, and independent verification.
+                    </p>
+                  </div>
+                </li>
+                <li class="feature-list__item">
+                  <svg class="feature-list__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" />
+                  </svg>
+                  <div>
+                    <div class="feature-list__title">Enclosed Global Delivery</div>
+                    <p class="feature-list__desc">
+                      Climate-controlled air and road transport directly to your residence.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+
+              <a href="contact.html" class="btn btn--gold">Visit Our Showroom</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Pillars -->
+      <section class="section section--ivory">
+        <div class="container">
+          <div class="section-header section-header--center" data-reveal>
+            <span class="eyebrow">Signature Experience</span>
+            <h2 class="heading-lg">The Art of Acquisition</h2>
+            <p class="lead">
+              From initial private viewing to discreet white-glove handover, every detail is
+              tailored to your schedule and standards.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-card__num">01</div>
+              <h3 class="pillar-card__title">Private Sourcing</h3>
+              <p class="pillar-card__text">
+                Access off-market grand tourers and limited-production allocations through our
+                global network of marque specialists and private collectors.
+              </p>
+            </article>
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-card__num">02</div>
+              <h3 class="pillar-card__title">Atelier Presentation</h3>
+              <p class="pillar-card__text">
+                Each vehicle is prepared with multi-stage paint correction and archival detailing
+                prior to private salon viewings.
+              </p>
+            </article>
+            <article class="pillar-card" data-reveal>
+              <div class="pillar-card__num">03</div>
+              <h3 class="pillar-card__title">Dedicated Concierge</h3>
+              <p class="pillar-card__text">
+                Seamless documentation, customs coordination, enclosed transport, and ongoing
+                stewardship support across continents.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Private Consultation CTA -->
+      <section class="section cta-band">
+        <div class="container">
+          <div class="cta-band__inner" data-reveal>
+            <span class="eyebrow">Private Client Services</span>
+            <h2 class="heading-lg">Seeking a Rare Specification?</h2>
+            <p class="lead" style="margin-inline: auto; margin-top: 1rem;">
+              Speak directly with our senior automotive specialists to discuss current inventory
+              or commission a confidential global search.
+            </p>
+            <div class="cta-band__actions">
+              <a href="cars.html" class="btn btn--gold">Browse Full Inventory</a>
+              <a href="contact.html" class="btn btn--outline-light">Contact Concierge</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html" class="brand">
+              <span class="brand__mark" aria-hidden="true">
+                <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <polygon points="18,2 33,10.5 33,25.5 18,34 3,25.5 3,10.5" />
+                  <path d="M11 24V12l7 8 7-8v12" />
+                </svg>
+              </span>
+              <span class="brand__text">
+                <span class="brand__name">Luxury Motors</span>
+                <span class="brand__sub">Geneva &middot; London</span>
+              </span>
+            </a>
+            <p class="footer-brand__desc">
+              A private automotive house dedicated to sourcing and presenting the world's finest
+              flagship sedans, grand tourers, and collector supercars.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="cars.html">Our Cars</a></li>
+              <li><a href="car-details.html">Car Details</a></li>
+              <li><a href="manage-cars.html">Manage Cars</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Marques</h3>
+            <ul class="footer-links">
+              <li><a href="cars.html">Rolls-Royce</a></li>
+              <li><a href="cars.html">Bentley</a></li>
+              <li><a href="cars.html">Mercedes-Maybach</a></li>
+              <li><a href="cars.html">Porsche</a></li>
+              <li><a href="cars.html">McLaren</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Flagship Salon</h3>
+            <div class="footer-contact">
+              <p>42 Berkeley Square, Mayfair<br />London W1J 5AW, United Kingdom</p>
+              <p><a href="tel:+442079460912">+44 (0) 20 7946 0912</a></p>
+              <p><a href="mailto:concierge@luxurymotors.com">concierge@luxurymotors.com</a></p>
+              <p>Mon &ndash; Sat: 09:30 &ndash; 18:30</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="currentYear">2026</span> Luxury Motors. All rights reserved.</p>
+          <div class="footer-bottom__links">
+            <a href="contact.html">Private Viewings</a>
+            <a href="manage-cars.html">Inventory Console</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cars.js"></script>
+  </body>
+</html>
